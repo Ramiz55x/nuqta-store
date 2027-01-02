@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  background: #000;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Hide scrollbars on horizontal shelves (Play-style rows). */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+::selection {
+  background: #fff;
+  color: #000;
+}

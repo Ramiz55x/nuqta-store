@@ -1,0 +1,15 @@
+{
+  "appId": "studio.nuqta.store",
+  "appName": "NUQTA STORE",
+  "webDir": "www",
+  "server": {
+    "url": "https://your-domain.vercel.app",
+    "cleartext": false,
+    "androidScheme": "https"
+  },
+  "android": {
+    "appendUserAgent": "NuqtaStore/1",
+    "allowMixedContent": false,
+    "backgroundColor": "#000000"
+  }
+}
