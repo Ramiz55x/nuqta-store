@@ -3,7 +3,7 @@
   "appName": "NUQTA STORE",
   "webDir": "www",
   "server": {
-    "url": "https://your-domain.vercel.app",
+    "url": "https://nuqta-store-pm8r.vercel.app",
     "cleartext": false,
     "androidScheme": "https"
   },
